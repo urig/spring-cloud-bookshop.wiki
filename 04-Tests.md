@@ -31,4 +31,8 @@
     }
 ```
 
-4. 
+## Component Test
+
+1. Next we'll add a component test for the `inventory` service.
+2. Under `src\test\java\com\example\inventory` add a new JUnit Test Case class called `ComponentTests`.
+3. 
