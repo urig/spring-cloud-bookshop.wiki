@@ -113,21 +113,22 @@ import static org.hamcrest.Matchers.*;
 ```
 9. Add this test to the class:
 ```
-	@Test
-	public void testCheckout() {
-		given()
-			.body("{" + 
-					" \"nameOnCard\":\"Uri\"," + 
-					" \"number\": 12345678," + 
-					" \"expiryMonth\": 12," + 
-					" \"expiryYear\": 2008," + 
-					" \"ccv\": 100" + 
-					"}").
-		when()
-			.contentType("application/json")
-			.put("http://localhost:8090/checkout/book/1").
-		then()
-			.statusCode(200);
-	}
+    @Test
+    public void testCheckout() {
+        given()
+            .body("{" + 
+                    " \"nameOnCard\":\"Uri\"," + 
+                    " \"number\": 12345678," + 
+                    " \"expiryMonth\": 12," + 
+                    " \"expiryYear\": 2008," + 
+                    " \"ccv\": 100" + 
+                    "}")
+            .contentType("application/json").
+        when()
+            .put("http://localhost:8090/checkout/book/1").
+        then()
+            .statusCode(200)
+            .and().body(is("true"));;
+    }
 ```
 10. Run both `checkout` and `billing` services and then run the test.
