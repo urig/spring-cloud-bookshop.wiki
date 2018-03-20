@@ -35,4 +35,47 @@
 
 1. Next we'll add a component test for the `inventory` service.
 2. Under `src\test\java\com\example\inventory` add a new JUnit Test Case class called `ComponentTests`.
-3. 
+3. Add these static imports: 
+```
+import static org.hamcrest.CoreMatchers.is;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
+import static org.springframework.test.web.servlet.setup.MockMvcBuilders.*;
+```
+
+4. Add the following annotations to the class:
+```
+@RunWith(SpringRunner.class)
+@SpringBootTest(classes = InventoryApplication.class)
+@WebAppConfiguration
+```
+
+5. Two members for `mockMvc`:
+```
+    @Autowired
+    private WebApplicationContext webApplicationContext;
+    private MockMvc mockMvc;
+```
+
+6. And a `@Before` to fire it up:
+```
+    @Before
+    public void setup() throws Exception {
+        this.mockMvc = webAppContextSetup(webApplicationContext).build();
+    }
+```
+
+7. And the test itself:
+```
+    @Test
+    public void getBook_id1_returnsMobyDick() throws Exception {
+        mockMvc.perform(get("/books/1"))
+            .andExpect(status().isOk())
+            .andExpect(content().contentType(MediaType.APPLICATION_JSON_UTF8.toString()))
+            .andExpect(jsonPath("$.id", is(1)))
+            .andExpect(jsonPath("$.title", is("Moby Dick")))
+            .andExpect(jsonPath("$.author", is("Herman Melville")))
+            .andExpect(jsonPath("$.price", is(30.0)))
+            .andExpect(jsonPath("$.numberOfCopies", is(10)));
+    }
+```
