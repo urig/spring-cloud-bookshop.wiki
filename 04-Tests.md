@@ -82,24 +82,29 @@ import static org.springframework.test.web.servlet.setup.MockMvcBuilders.*;
 
 ## End to End Tests
 1. In STS, Create a new Maven project.
-2. Don't forget to set the location to your working folder.
-3. Click "Next" and choose "maven-archetype-quickstart".
-4. Click next and enter artifactId "end-to-end-tests".
+2. Choose "Create a simple project (...)".
+3. Don't forget to set the location to your working folder **including the project name**.
+4. Click next and enter Group Id "com.example" and Artifact Id and name "end-to-end-tests".
 5. Click "Finish".
-6. In `pom.xml` add a dependency on RestAssured:
+6. In `pom.xml` add a dependency on JUnit and RestAssured:
 ```
-<dependency>
-      <groupId>io.rest-assured</groupId>
-      <artifactId>rest-assured</artifactId>
-      <version>3.0.7</version>
-      <scope>test</scope>
-</dependency>
-```
-
-7. Delete `App.java` under `src/main/java`.
-8. Under `src/test/java` rename `AppTests` to `CheckoutTests`.
-9. Clean up the Test Case by removing `extends TestCase` and all methods.
-10. Add this test to the class:
+	<dependencies>
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.12</version>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>rest-assured</artifactId>
+			<version>3.0.7</version>
+			<scope>test</scope>
+		</dependency>
+	</dependencies>```
+7. Create a new package `com.example.e2etests` under `end-to-end-tests/src/test/java`
+8. Create a new JUnit Test Case class called `CheckoutTests` there.
+9. Add this test to the class:
 ```
 
 ```
