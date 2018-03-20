@@ -101,10 +101,32 @@ import static org.springframework.test.web.servlet.setup.MockMvcBuilders.*;
 			<version>3.0.7</version>
 			<scope>test</scope>
 		</dependency>
-	</dependencies>```
+	</dependencies>
+```
 7. Create a new package `com.example.e2etests` under `end-to-end-tests/src/test/java`
 8. Create a new JUnit Test Case class called `CheckoutTests` there.
+9. Add these static imports:
+```
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+```
 9. Add this test to the class:
 ```
-
+	@Test
+	public void testCheckout() {
+		given()
+			.body("{" + 
+					"	\"nameOnCard\":\"Uri\"," + 
+					"	\"number\": 12345678," + 
+					"	\"expiryMonth\": 12," + 
+					"	\"expiryYear\": 2008," + 
+					"	\"ccv\": 100" + 
+					"}").
+		when()
+			.contentType("application/json")
+			.put("http://localhost:8090/checkout/book/1").
+		then()
+			.statusCode(200);
+	}
 ```
