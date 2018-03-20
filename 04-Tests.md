@@ -117,11 +117,11 @@ import static org.hamcrest.Matchers.*;
 	public void testCheckout() {
 		given()
 			.body("{" + 
-					"	\"nameOnCard\":\"Uri\"," + 
-					"	\"number\": 12345678," + 
-					"	\"expiryMonth\": 12," + 
-					"	\"expiryYear\": 2008," + 
-					"	\"ccv\": 100" + 
+					" \"nameOnCard\":\"Uri\"," + 
+					" \"number\": 12345678," + 
+					" \"expiryMonth\": 12," + 
+					" \"expiryYear\": 2008," + 
+					" \"ccv\": 100" + 
 					"}").
 		when()
 			.contentType("application/json")
@@ -130,3 +130,4 @@ import static org.hamcrest.Matchers.*;
 			.statusCode(200);
 	}
 ```
+10. Run both `checkout` and `billing` services and then run the test.
