@@ -62,7 +62,7 @@
     ```
 
 10. Create a new interface called `BillingClient.java`
-```
+    ```
     import org.springframework.cloud.openfeign.FeignClient;
     import org.springframework.web.bind.annotation.PutMapping;
     import org.springframework.web.bind.annotation.RequestBody;
@@ -75,7 +75,7 @@
         public boolean chargeCreditCard(@RequestBody CreditCard creditCard);
 
     }
-```
+    ```
 
 11. Add a new controller class called `CheckoutRestController.java`:
     ```
