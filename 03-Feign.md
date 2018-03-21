@@ -1,4 +1,4 @@
-## Exercice 3 - Feign
+## Exercise 3 - Feign
 
 ### The checkout service
 1. Browse to https://start.spring.io/ .
