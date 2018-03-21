@@ -18,6 +18,6 @@
         return "Hello, " + name;
     }
     ```
-12. Run the project as a Spring Boot app (`mvn spring-boot:run`)
-13. Browse `to localhost:8080/hello/?name=World!`
+12. Run the project as a Spring Boot app (ex: `mvn spring-boot:run`)
+13. Browse to `localhost:8080/hello/?name=World!`
 
