@@ -77,14 +77,14 @@
     }
     ```
 
-9. Add a new repository interface to the project:
+9. Add a new interface to the project called `BookRepository`:
     ```
     import org.springframework.data.jpa.repository.JpaRepository;
     
     public interface BookRepository extends JpaRepository<Book, Long> {}
     ```
 
-10. Add a new REST controller to the class:
+10. Add a new REST controller class called `InventoryRestController.java`:
     ```
     import java.util.List;
     import org.springframework.beans.factory.annotation.Autowired;
@@ -123,11 +123,12 @@
     }
     ```
 
-11. Go to the `InventoryApplication` class and populate the DB using this    `CommandLineRunner`:
+11. Go to the `InventoryApplication` class and populate the DB using this `CommandLineRunner`:
     ```
 	    @Bean
 	    public CommandLineRunner getInit(BookRepository bookRepository) {
 		    return (args) -> bookRepository.save(new Book(1, "Moby Dick", "Herman Melville", new BigDecimal(30), 10));
 	    }
     ```
-
+12. Run the project as a Spring Boot App.
+13. Using a browser or postman GET http://localhost:8080/books/1
