@@ -10,7 +10,7 @@
 6. Notice we have `HelloWorldApplication.java` and its test. The microservice runs as a console application.
 7. Take a moment to review the pom.xml file
 7. Add a new class called `HelloRestController`
-7. Annotate it with `@RestController` and `@RequestMapping("/hello")`. Explain the annotations.
+7. Annotate it with `@RestController` and `@RequestMapping("/hello")`. 
 8. Add this method to the class: 
     ```
     @GetMapping()
