@@ -134,17 +134,16 @@ public interface BillingClient {
 
 ### Putting it all together
 1. Run both Spring Boot applications (via Alt-Shift-D + B)
-2. Using **Postman** make a put request to http://localhost:8090/1 with this payload:
+2. Using **Postman** make a PUT request to http://localhost:8090/checkout/1 with this payload:
     ```
     {
-    	"nameOnCard":"moshe",
+    	"nameOnCard":"Uri",
     	"number":12345678,
     	"expiryMonth":12,
     	"expiryYear":2008,
     	"ccv":100
     }
     ```
-Remember to set `Content-Type` header to `application/json`
-3. Use a breakpoint where Feign calls the `billing` service from the `checkout` service.
+3. Remember to set `Content-Type` header to `application/json`
 
 
