@@ -61,9 +61,23 @@
     }
     ```
 
-10. Create a new interface called BillingClient
+10. Create a new interface called `BillingClient.java`
+```
+import org.springframework.cloud.openfeign.FeignClient;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestParam;
 
-11. Add a new controller class called CheckoutRestController:
+@FeignClient(name="billing", url="http://localhost:8100/billing")
+public interface BillingClient {
+
+	@PutMapping(value = "creditCardCharge")
+	public boolean chargeCreditCard(@RequestBody CreditCard creditCard);
+
+}
+```
+
+11. Add a new controller class called `CheckoutRestController.java`:
     ```
     import org.springframework.web.bind.annotation.PathVariable;
     import org.springframework.web.bind.annotation.PutMapping;
