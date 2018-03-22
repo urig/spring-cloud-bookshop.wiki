@@ -4,7 +4,7 @@
 
 1. Browse to https://start.spring.io/ .
 2. Enter artifact name `eureka-server`.
-3. Choose `Web` and `Eureka` as dependencies.
+3. Choose `Web` and `Eureka Server` as dependencies.
 4. Download the project and extract it to the working folder.
 5. Import to STS as Maven project.
 6. Annotate `EurakaServerApplication` with `@EnableEurekaServer`.
