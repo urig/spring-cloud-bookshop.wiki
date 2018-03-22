@@ -18,7 +18,7 @@
     		long bookId = 1L;
     		BookRepository bookRepository = mock(BookRepository.class);
     		Book expected = new Book(bookId, "Moby Dick", "Herman Melville", new BigDecimal(100), 1);
-    		when(bookRepository.getBookById(bookId)).thenReturn(Optional.of(expected));
+    		when(bookRepository.findById(bookId)).thenReturn(Optional.of(expected));
     		InventoryRestController target = new InventoryRestController(bookRepository);
     		
     		// Act
