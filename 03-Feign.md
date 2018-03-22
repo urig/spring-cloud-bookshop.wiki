@@ -7,7 +7,7 @@
 4. Download the project and extract it to the working folder.
 5. Import to STS as Maven project.
 6. Examine the pom.xml file with the class.
-7. Goto `application.properties` and set `server.port=8090`.
+7. Goto `src/main/resources/application.properties` and set `server.port=8090`.
 8. Create the class CreditCard
     ```
     public class CreditCard {
