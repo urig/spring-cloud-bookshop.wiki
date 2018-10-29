@@ -117,11 +117,13 @@ import org.springframework.web.context.WebApplicationContext;
 ```
 7. Create a new package `com.example.e2etests` under `end-to-end-tests/src/test/java`
 8. Create a new JUnit Test Case class called `CheckoutTests` there.
-9. Add these static imports:
+9. Add these imports:
 ```
 import static io.restassured.RestAssured.*;
 import static io.restassured.matcher.RestAssuredMatchers.*;
 import static org.hamcrest.Matchers.*;
+
+import org.junit.Test;
 ```
 9. Add this test to the class:
 ```
