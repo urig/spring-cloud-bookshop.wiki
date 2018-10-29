@@ -26,15 +26,7 @@ In each client app (inventory, checkout, billing)
     <spring-cloud.version>Finchley.M8</spring-cloud.version>
     ```
     
-    b. Add to `<dependencies>`
-    ```
-    <dependency>
-        <groupId>org.springframework.cloud</groupId>
-        <artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
-    </dependency>
-    ```
-    
-    c. Add to `<project>`:
+    b. Add to `<project>`:
     ```
 	<dependencyManagement>
 		<dependencies>
@@ -47,6 +39,14 @@ In each client app (inventory, checkout, billing)
 			</dependency>
 		</dependencies>
 	</dependencyManagement>
+    ```
+    
+    c. Add to `<dependencies>`
+    ```
+    <dependency>
+        <groupId>org.springframework.cloud</groupId>
+        <artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+    </dependency>
     ```
 
     d. Add to `<project>`:
