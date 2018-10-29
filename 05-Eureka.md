@@ -20,6 +20,7 @@
 ### Eureka Clients
 In each client app (inventory, checkout, billing)
 1. Add the following to the pom.xml
+
     a. Add to `<properties>`
     ```
     <spring-cloud.version>Finchley.M8</spring-cloud.version>
