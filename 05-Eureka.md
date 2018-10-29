@@ -50,7 +50,7 @@ In each client app (inventory, checkout, billing)
     ```
 
 2. Annotate the `Application` with `@EnableEurekaClient`
-3. In `application.properties` add 
+3. In `application.properties` add (replacing *<service-name>* with the service name)
     ```
     spring.application.name=<service-name>
     eureka.serviceUrl.default=http://localhost:8761/eureka/v2/ 
