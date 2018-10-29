@@ -52,11 +52,11 @@ In each client app (inventory, checkout, billing)
 2. Annotate the `Application` with `@EnableEurekaClient`
 3. In `application.properties` add 
     ```
-    spring.application.name = <service-name>
+    spring.application.name=<service-name>
     eureka.serviceUrl.default=http://localhost:8761/eureka/v2/ 
     eureka.preferSameZone=true 
     eureka.shouldUseDns=false 
-    eureka.decoderName=JacksonJson 
+    eureka.decoderName=JacksonJson
     ```
 5. Re-run the three apps
 6. Refresh the page at http://localhost:8761
