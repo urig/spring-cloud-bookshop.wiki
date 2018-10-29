@@ -6,7 +6,7 @@
 3. Enter artifact name `hello-world`.
 4. Choose `Web` as a dependency.
 5. Download the project and extract it to the working folder.
-6. Import to STS as Maven project.
+6. Import to STS as Maven > Existing Maven Project.
 6. Notice we have `HelloWorldApplication.java` and its test. The microservice runs as a console application.
 7. Take a moment to review the `pom.xml` file
 7. Add a new class called `HelloRestController`
