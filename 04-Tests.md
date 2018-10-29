@@ -93,7 +93,7 @@ import org.springframework.web.context.WebApplicationContext;
 ```
 
 ## End to End Tests
-1. In STS, Create a new Maven project.
+1. In STS, Create a New > Other > Maven > Maven Project.
 2. Choose "Create a simple project (...)".
 3. Don't forget to set the location to your working folder **including the project name**.
 4. Click next and enter Group Id "com.example" and Artifact Id and name "end-to-end-tests".
