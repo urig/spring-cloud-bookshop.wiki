@@ -23,7 +23,7 @@ In each client app (inventory, checkout, billing)
 
     a. Add to `<properties>`
     ```
-    <spring-cloud.version>Finchley.M8</spring-cloud.version>
+    <spring-cloud.version>Finchley.SR2</spring-cloud.version>
     ```
     
     b. Add to `<project>`:
@@ -49,20 +49,6 @@ In each client app (inventory, checkout, billing)
     </dependency>
     ```
 
-    d. Add to `<project>`:
-    ```
-	<repositories>
-		<repository>
-			<id>spring-milestones</id>
-			<name>Spring Milestones</name>
-			<url>https://repo.spring.io/milestone</url>
-			<snapshots>
-				<enabled>false</enabled>
-			</snapshots>
-		</repository>
-	</repositories>
-    ```
-
 2. Annotate the `Application` with `@EnableEurekaClient`
 3. In `application.properties` add 
     ```
@@ -75,7 +61,9 @@ In each client app (inventory, checkout, billing)
 5. Re-run the three apps
 6. Refresh the page at http://localhost:8761
 7. In the `checkout` service fix the BillingClient:
+
     a. `@FeignClient("billing")`
+
     b. `@PutMapping(value = "/billing/creditCardCharge")`
 8. Terminate and Relaunch `checkout`
 9. Demonstrate through **Postman** that `checkout` still works
