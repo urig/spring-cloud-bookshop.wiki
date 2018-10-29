@@ -12,7 +12,7 @@
     ```
     spring.application.name = eureka-server
     eureka.name = eureka-server
-    server.port = 8761 
+    server.port = 8761
     ```
 8. Run as Spring Boot app.
 9. Browse to http://localhost:8761
