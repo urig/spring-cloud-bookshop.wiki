@@ -61,12 +61,12 @@
     }
     ```
 
-10. Create a new interface called `BillingClient.java`
+9. Create a new interface called `BillingClient.java`
     ```
     import org.springframework.cloud.openfeign.FeignClient;
     import org.springframework.web.bind.annotation.PutMapping;
     import org.springframework.web.bind.annotation.RequestBody;
-    import org.springframework.web.bind.annotation.RequestParam;
+
 
     @FeignClient(name="billing", url="http://localhost:8100/billing")
     public interface BillingClient {
@@ -77,7 +77,7 @@
     }
     ```
 
-11. Add a new controller class called `CheckoutRestController.java`:
+10. Add a new controller class called `CheckoutRestController.java`:
     ```
     import org.springframework.web.bind.annotation.PathVariable;
     import org.springframework.web.bind.annotation.PutMapping;
@@ -102,7 +102,7 @@
     }
     ```
 
-12. Go to `CheckoutApplication` and annotate it with `@EnableFeignClients`
+11. Go to `CheckoutApplication` and annotate it with `@EnableFeignClients`
 
 
 ### The billing service
