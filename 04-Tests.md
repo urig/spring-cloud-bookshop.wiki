@@ -42,22 +42,28 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 import static org.springframework.test.web.servlet.setup.MockMvcBuilders.*;
 ```
-
-4. Add the following annotations to the class:
+4. And these regular imports:
+```
+import org.junit.runner.RunWith;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.junit4.SpringRunner;
+import org.springframework.test.context.web.WebAppConfiguration;
+```
+5. Add the following annotations to the class:
 ```
 @RunWith(SpringRunner.class)
 @SpringBootTest(classes = InventoryApplication.class)
 @WebAppConfiguration
 ```
 
-5. Two members for `mockMvc`:
+6. Two members for `mockMvc`:
 ```
     @Autowired
     private WebApplicationContext webApplicationContext;
     private MockMvc mockMvc;
 ```
 
-6. And a `@Before` to fire it up:
+7. And a `@Before` to fire it up:
 ```
     @Before
     public void setup() throws Exception {
@@ -65,7 +71,7 @@ import static org.springframework.test.web.servlet.setup.MockMvcBuilders.*;
     }
 ```
 
-7. And the test itself:
+8. And the test itself:
 ```
     @Test
     public void getBook_id1_returnsMobyDick() throws Exception {
