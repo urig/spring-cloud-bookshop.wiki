@@ -1,7 +1,7 @@
 ## Exercise 1 - Hello, World
 
-1. Fire up STS (because it takes a while to start up).
-2. Create your working folder. Ex: `md c:\spring-cloud-bookshop`
+1. Fire up [STS](https://spring.io/tools) (it takes a while to start up so you can skip to step 2 in the meanwhile).
+2. Create your workspace folder. Ex: `md c:\spring-cloud-bookshop`
 2. Browse to https://start.spring.io/ .
 3. Enter artifact name `hello-world`.
 4. Choose `Web` as a dependency.
