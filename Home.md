@@ -1,6 +1,6 @@
 Welcome to the `spring-cloud-bookshop` wiki!
 
-`spring-cloud-bookshop` is a sample microservices project in Java, implemented using the Spring Cloud framework. It is intended as a companion to the [Practical Agile Microservices Done Right](https://practical-agile.com/courses/practical-code-week/microservices-done-right) workshop.
+`spring-cloud-bookshop` is a sample microservices project in Java, implemented using the [Spring Cloud](https://spring.io/projects/spring-cloud) framework. It is intended as a companion to the [Practical Agile 'Microservices Done Right'](https://practical-agile.com/courses/practical-code-week/microservices-done-right) workshop.
 
 Follow the instructions in the Wiki pages listed below in order, as the workshop progresses:
 
